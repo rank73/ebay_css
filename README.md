@@ -11,4 +11,4 @@ CSS and HTML snippets for styling eBay listing descriptions (2023). eBay descrip
 | `bootstrap.css` | A customised Bootstrap v3.3.5 build (MIT licence, Twitter, Inc.) |
 | `fonts.css` | Font Awesome Free 5.1.0 CSS (Icons CC BY 4.0, Fonts SIL OFL 1.1, Code MIT) |
 
-Notes: some snippets load an image from imgur and fonts from Google/Bootstrap CDNs. This is a small personal archive, not a maintained library, and has no licence of its own; third-party files keep their original licences.
+Notes: some snippets load an image from imgur and fonts from Google/Bootstrap CDNs. This is a small personal archive, not a maintained library. The original snippets in this repository are released under the [MIT License](LICENSE). Third-party files (`bootstrap.css`, `fonts.css`) keep their original licences, as noted above.
